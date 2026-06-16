@@ -12,7 +12,6 @@ venv/
 env/
 
 # Experiment outputs and trained models
-improvement/results/
 original repo/saved_nets/
 *.pt
 

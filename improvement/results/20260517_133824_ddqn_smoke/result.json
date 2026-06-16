@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-05-17T13:38:24.462033",
+  "agent": "ddqn",
+  "episodes": 1,
+  "battery_kwh": 20.0,
+  "pmax_kw": 6.0,
+  "efficiency": 0.9,
+  "data_path": "C:\\Users\\HP\\Desktop\\UNI\\RL\\original repo\\data\\rtp.csv",
+  "raw_results": [
+    -950.5601444860854,
+    -950.2012843398476,
+    -1140.724849493819,
+    1973.542247472384
+  ],
+  "absolute_costs": {
+    "dqn": 950.56,
+    "compare": 950.2,
+    "second_baseline": 1140.72,
+    "no_pv_no_battery": 1973.54
+  },
+  "model_dir": null
+}

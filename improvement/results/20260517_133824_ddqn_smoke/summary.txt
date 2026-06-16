@@ -1,0 +1,9 @@
+Improvement Experiment Summary
+Agent: ddqn
+Episodes: 1
+Battery: 20.0 kWh
+Pmax: 6.0 kW
+Efficiency: 0.9
+Absolute DQN cost: 950.56
+Absolute compare cost: 950.2
+Absolute second baseline cost: 1140.72
