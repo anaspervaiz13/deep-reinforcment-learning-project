@@ -1,0 +1,36 @@
+# Python cache and test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs and trained models
+improvement/results/
+original repo/saved_nets/
+*.pt
+
+# Large media and archives
+*.mp4
+*.zip
+
+# Office/PDF export artifacts
+*.pdf
+*.docx
+*.pptx
+
+# Local notes and writeups not needed for code upload
+exam_notes.md
+proposal.txt
+proposal presentation.mp4
+final_report.md
+
+presentation_notes.txt
+base paper.txt
+audit/reproduction_audit.md
